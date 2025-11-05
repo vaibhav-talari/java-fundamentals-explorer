@@ -18,5 +18,7 @@
   </dependencies>
   <modules>
     <module>java-25-explorer</module>
+    <module>java-21-explorer</module>
+    <module>java-common-fundamentals</module>
   </modules>
 </project>
