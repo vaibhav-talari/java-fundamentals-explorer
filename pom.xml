@@ -20,5 +20,6 @@
     <module>java-25-explorer</module>
     <module>java-21-explorer</module>
     <module>java-common-fundamentals</module>
+    <module>java-17-explorer</module>
   </modules>
 </project>
